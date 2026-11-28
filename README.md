@@ -41,7 +41,7 @@ A comprehensive food discovery platform for Parul University students. PUFood he
   - PDF menus for each outlet
   - Direct links to outlet pages
 
-## Quick Start
+## Quick Start 
 
 ### Web Application
 
